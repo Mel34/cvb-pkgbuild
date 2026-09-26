@@ -1,0 +1,10 @@
+post_install() {
+    echo
+    echo "CVB is installed."
+    echo "To enable CVB's resident capture mode, add this to your ~/.bashrc:"
+    echo
+    echo "    source /usr/share/cvb/cvb.bash"
+    echo
+    echo "Then start a new shell or source ~/.bashrc."
+    echo
+}
