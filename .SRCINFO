@@ -1,0 +1,20 @@
+pkgbase = cvb
+	pkgdesc = Capture, View, Bridge — terminal-to-LLM exchange utility
+	pkgver = 0.9.1
+	pkgrel = 1
+	url = https://github.com/Mel34/cvb
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = git
+	depends = bash
+	depends = gcc-libs
+	depends = glibc
+	depends = libinput
+	depends = systemd-libs
+	depends = libcanberra
+	options = !lto
+	source = cvb::git+https://github.com/Mel34/cvb.git#tag=v0.9.1
+	sha256sums = SKIP
+
+pkgname = cvb
